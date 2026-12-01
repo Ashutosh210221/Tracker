@@ -1,0 +1,29 @@
+{
+  "name": "safezone-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SafeZone real-time location alert backend",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "simulate": "node scripts/simulate-flow.js",
+    "generate-vapid": "node scripts/generate-vapid-keys.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.7.0",
+    "nanoid": "^6.0.1",
+    "socket.io": "^4.8.3",
+    "web-push": "^3.6.7"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.3"
+  }
+}
