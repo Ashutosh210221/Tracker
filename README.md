@@ -30,7 +30,7 @@ Open the local Vite URL printed in the terminal. Browser geolocation requires HT
 
 ## Deploy to Vercel
 
-Import the Git repository into Vercel with the repository root as the project root. The root [`vercel.json`](vercel.json) installs and builds `client/`, serves `client/dist`, and rewrites deep links to the SPA entry point. Add these Vercel environment variables for Production and Preview:
+Import the Git repository into Vercel with `client` as the Root Directory. The [`client/vercel.json`](client/vercel.json) rewrites deep links to the SPA entry point. Add these Vercel environment variables for Production and Preview:
 
 - `VITE_SUPABASE_URL`
 - `VITE_SUPABASE_PUBLISHABLE_KEY`
